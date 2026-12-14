@@ -140,5 +140,12 @@
   "storytold/photocraft": { "category": "media", "note": "open-source Photoshop на Rust; тема adobe-photoshop-2026-ai тягне в агенти" },
   "storytold/photocraft-corpus": { "category": "media", "note": "тестові дані для photocraft; без тем правила не бачать" },
   "Understand-Anything": { "category": "memory" },
-  "waku-agent": { "category": "agents" }
+  "waku-agent": { "category": "agents" },
+  "aivars/shipcrew": { "category": "agents", "note": "екіпаж агентів для збірки застосунків; qa в темах — роль тестувального агента, не QA-тулкіт" },
+  "ersinkoc/phonebox": { "category": "devops", "note": "панель керування зі старого Android; claude-code/codex у темах тягнуть в агентів" },
+  "google-deepmind/formal-papers": { "category": "resources", "note": "колекція formal Lean-доведень; без ключових слів правила нічого не бачать" },
+  "maobao-ai/banana3-25d-parallax": { "category": "media", "note": "артефакт — 2.5D parallax-ролик з одного кадру; agent-skill у темах збиває в skill-паки" },
+  "n8n-io/nod": { "category": "agents", "note": "особистий агент n8n з власним комп'ютером; privacy у темах тягне в безпеку" },
+  "rokartur/rscode": { "category": "devops", "note": "VS Code, переписаний на Rust; без тем і ключових слів правила не бачать" },
+  "sudiptacmd/homedroid": { "category": "devops", "note": "home server зі старого Android; llama-cpp у темах тягне в LLM-інфру" }
 }
