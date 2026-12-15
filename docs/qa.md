@@ -6,9 +6,9 @@
 
 | Проєкт | Оригінал | ★ | Мова | Що це |
 | --- | --- | --: | --- | --- |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) 🔗 | — | 28 390 | TypeScript | Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple… **— правила відносять до безпеки через red teaming, але за суттю це тест-фреймворк для промптів** |
-| [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) 🔗 | — | 23 393 | TypeScript | MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance |
-| [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) 🔗 | — | 11 284 | Python | Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture… |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) 🔗 | — | 28 403 | TypeScript | Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple… **— правила відносять до безпеки через red teaming, але за суттю це тест-фреймворк для промптів** |
+| [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) 🔗 | — | 23 392 | TypeScript | MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance |
+| [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) 🔗 | — | 11 283 | Python | Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture… |
 | [SonarSource/sonarqube](https://github.com/SonarSource/sonarqube) 🔗 | — | 11 262 | Java | Continuous Inspection |
 | [AirtestProject/Airtest](https://github.com/AirtestProject/Airtest) 🔗 | — | 9 698 | Python | UI Automation Framework for Games and Apps |
 | [refreshdotdev/web-eval-agent](https://github.com/refreshdotdev/web-eval-agent) 🔗⚠️ | — | 1 231 | Python | An MCP server that autonomously evaluates web applications. |
