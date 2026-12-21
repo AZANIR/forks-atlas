@@ -22,7 +22,7 @@
   </tr>
 </table>
 
-**Швидкий перехід** · [Архів](docs/archive.md) 4 · [Безпека](docs/security.md) 52 · [QA](docs/qa.md) 34 · [Skills](docs/skills.md) 74 · [LLM-інфра](docs/llm-infra.md) 34 · [Пам'ять](docs/memory.md) 31 · [Медіа](docs/media.md) 66 · [Агенти](docs/agents.md) 124 · [DevOps](docs/devops.md) 22 · [Ресурси](docs/resources.md) 25 · [Веб](docs/web.md) 8
+**Швидкий перехід** · [Архів](docs/archive.md) 4 · [Безпека](docs/security.md) 53 · [QA](docs/qa.md) 36 · [Skills](docs/skills.md) 72 · [LLM-інфра](docs/llm-infra.md) 34 · [Пам'ять](docs/memory.md) 31 · [Медіа](docs/media.md) 66 · [Агенти](docs/agents.md) 123 · [DevOps](docs/devops.md) 22 · [Ресурси](docs/resources.md) 25 · [Веб](docs/web.md) 8
 
 ### Позначки
 
@@ -39,6 +39,6 @@
 
 `scripts/update.py` тягне список форків через GitHub GraphQL, додає проєкти з `scripts/extra.json` (ті, за якими стежимо без форку), розкладає все за правилами і перегенеровує цю сторінку, теки в `docs/` та `data/forks.json`. Правила й тексти категорій лежать у самому скрипті, ручні виправлення — у `scripts/overrides.json`.
 
-`474 проєкти` · `13 762 862 ★ сумарно` · `11 тек` · `оновлено 15.12.2026`
+`474 проєкти` · `13 976 777 ★ сумарно` · `11 тек` · `оновлено 21.12.2026`
 
 Деталі, формат винятків і як додати категорію — у [docs/how-it-works.md](docs/how-it-works.md).
