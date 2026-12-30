@@ -1,4 +1,4 @@
-![Атлас проєктів @AZANIR — 474 проєкти](assets/readme/hero.svg)
+![Атлас проєктів @AZANIR — 501 проєкт](assets/readme/hero.svg)
 
 Каталог проєктів, за якими стежу. Здебільшого це посилання на оригінали (🔗) і лише 4 форки. Розкладено по теках, оновлюється автоматично раз на тиждень.
 
@@ -22,7 +22,7 @@
   </tr>
 </table>
 
-**Швидкий перехід** · [Архів](docs/archive.md) 4 · [Безпека](docs/security.md) 53 · [QA](docs/qa.md) 36 · [Skills](docs/skills.md) 72 · [LLM-інфра](docs/llm-infra.md) 34 · [Пам'ять](docs/memory.md) 31 · [Медіа](docs/media.md) 65 · [Агенти](docs/agents.md) 123 · [DevOps](docs/devops.md) 23 · [Ресурси](docs/resources.md) 25 · [Веб](docs/web.md) 8
+**Швидкий перехід** · [Архів](docs/archive.md) 4 · [Безпека](docs/security.md) 54 · [QA](docs/qa.md) 36 · [Skills](docs/skills.md) 72 · [LLM-інфра](docs/llm-infra.md) 37 · [Пам'ять](docs/memory.md) 31 · [Медіа](docs/media.md) 71 · [Агенти](docs/agents.md) 128 · [DevOps](docs/devops.md) 29 · [Ресурси](docs/resources.md) 30 · [Веб](docs/web.md) 9
 
 ### Позначки
 
@@ -39,6 +39,6 @@
 
 `scripts/update.py` тягне список форків через GitHub GraphQL, додає проєкти з `scripts/extra.json` (ті, за якими стежимо без форку), розкладає все за правилами і перегенеровує цю сторінку, теки в `docs/` та `data/forks.json`. Правила й тексти категорій лежать у самому скрипті, ручні виправлення — у `scripts/overrides.json`.
 
-`474 проєкти` · `14 181 499 ★ сумарно` · `11 тек` · `оновлено 28.12.2026`
+`501 проєкт` · `14 493 327 ★ сумарно` · `11 тек` · `оновлено 30.12.2026`
 
 Деталі, формат винятків і як додати категорію — у [docs/how-it-works.md](docs/how-it-works.md).
